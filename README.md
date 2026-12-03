@@ -53,7 +53,7 @@
 <img width="1247" height="922" alt="Screenshot 2026-12-03 105915" src="https://github.com/user-attachments/assets/d30c7bc3-ed3c-4830-b62b-9f9e6ea16278" />
 <img width="1267" height="918" alt="Screenshot 2026-12-03 105954" src="https://github.com/user-attachments/assets/10673db4-2b77-4852-9b0b-f32de7779438" />
 <img width="1142" height="907" alt="Screenshot 2026-12-03 110019" src="https://github.com/user-attachments/assets/c2fb4c34-2949-4292-81ea-8c04ebf3cefe" />
-### Name: Hemaragini K
-### Register Number: 26014761
+### Name: ShanthanuB
+### Register Number: 26004978
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
